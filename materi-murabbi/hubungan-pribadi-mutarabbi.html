@@ -105,7 +105,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline
 .reflect{display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:start}
 .prompt-card{background:var(--primary);color:var(--primary-ink);border-radius:var(--r);padding:28px;min-height:220px;display:grid;align-content:space-between;gap:20px}
 .prompt-card .pq{font-family:var(--display);font-size:clamp(1.3rem,3vw,1.9rem);font-weight:700;line-height:1.25}
-.prompt-card .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.prompt-card .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.reflect>*,.dims>*,.duo>*,.trust>*,.onion>*,.role-detail>*,.dodont>*{min-width:0}
 .prompt-card .btn{background:transparent;color:var(--primary-ink);border-color:currentColor}
 .dots{display:flex;gap:6px}
 .dots i{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.35}
@@ -160,7 +161,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline
 .dims{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
 .dim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .dim .cap{grid-column:1/-1;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;text-align:center}
-.dim button{border:2px solid var(--line);background:transparent;border-radius:8px;padding:8px 4px;font-weight:700;font-size:.9rem}
+.dim button{border:2px solid var(--line);background:transparent;border-radius:8px;padding:8px 4px;font-weight:700;font-size:.9rem;min-width:0;overflow-wrap:anywhere}
 .dim button[aria-pressed="true"]{border-color:var(--primary);background:var(--primary);color:var(--primary-ink)}
 .ptype{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:16px}
 .ptype .hd{display:flex;gap:14px;align-items:center}
@@ -232,6 +233,8 @@ body.present main{padding-bottom:80px}
   .loop{grid-template-columns:1fr}
   .loop .arr{transform:rotate(90deg)}
   .brand{display:none}
+  .dim button{font-size:.8rem}
+  .prompt-card{padding:20px}
 }
 </style>
 
